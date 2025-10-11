@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/techfyrox/static/css/main.d5b086a9.css",
+    "main.js": "/techfyrox/static/js/main.b9578d52.js",
+    "static/media/carriers_herobg.png": "/techfyrox/static/media/carriers_herobg.62395b3b0974a1de5593.png",
+    "static/media/heroback.jpg": "/techfyrox/static/media/heroback.0a2a35d7e472c4809da2.jpg",
+    "static/media/dashboard.png": "/techfyrox/static/media/dashboard.06a83f35214a104d2da9.png",
+    "static/media/phone1.png": "/techfyrox/static/media/phone1.491ff2610585a007c905.png",
+    "static/media/phone.png": "/techfyrox/static/media/phone.f66acfa0be324fef2cb8.png",
+    "static/media/addtocart.png": "/techfyrox/static/media/addtocart.6d4d1dc732617c5b3d94.png",
+    "static/media/whatweserve.jpg": "/techfyrox/static/media/whatweserve.309b05600411ac3f7cc9.jpg",
+    "static/media/logo.png": "/techfyrox/static/media/logo.5622a05a3c7e87f14e5f.png",
+    "static/media/usertable.png": "/techfyrox/static/media/usertable.902b4cb12c20e41d1375.png",
+    "static/media/blog.jpg": "/techfyrox/static/media/blog.6397efcf72c2c19de59e.jpg",
+    "static/media/handcard.png": "/techfyrox/static/media/handcard.b9fdb166ae0afb331ff9.png",
+    "index.html": "/techfyrox/index.html",
+    "main.d5b086a9.css.map": "/techfyrox/static/css/main.d5b086a9.css.map",
+    "main.b9578d52.js.map": "/techfyrox/static/js/main.b9578d52.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d5b086a9.css",
+    "static/js/main.b9578d52.js"
+  ]
+}
