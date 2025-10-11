@@ -1,0 +1,116 @@
+/* Container with gradient background */
+.designmvp-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1080px;
+  margin: 20px auto;
+  padding: 30px 8px;
+  background: linear-gradient(to right, #e9d5ff, #7c3aed);
+  border: 15px solid #e5e7eb;
+}
+
+/* Left side */
+.designmvp-left {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.designmvp-left h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.designmvp-left p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #374151;
+}
+
+/* Button */
+.designmvp-button {
+  align-self: flex-start;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.designmvp-button:hover {
+  background-color: #1e40af;
+}
+
+/* Right side grid */
+.designmvp-grid-container {
+  flex: 1;
+  max-width: 50%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 350px 250px;
+  gap: 20px;
+  width: 100%;
+}
+
+.designmvp-item {
+  border-radius: 12px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Image backgrounds from /public/pictures/images/ */
+.designmvp-bottom-right {
+  grid-column: span 3;
+  grid-row: 1;
+  background-image: url("/public/pictures/images/dashboard.png");
+}
+
+.designmvp-bottom-left {
+  grid-column: span 1;
+  grid-row: 1;
+  background-color: #7b68ee;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.designmvp-top-left {
+  grid-column: span 2;
+  grid-row: 2;
+  background-image: url("/public/pictures/images/handcard.png");
+}
+
+.designmvp-top-right {
+  grid-column: span 2;
+  grid-row: 2;
+  background-image: url("/public/pictures/images/usertable.png");
+}
+
+/* Overlay */
+.designmvp-dashboard-text {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-size: 48px;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 2px;
+}

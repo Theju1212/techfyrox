@@ -1,0 +1,125 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #00000080;
+  padding: 0.7rem 2rem;
+  position: fixed;
+  top: 15px;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+  box-sizing: border-box;
+  backdrop-filter: blur(6px);
+  border-radius: 0 0 12px 12px;
+}
+
+/* ✅ Logo using public path */
+.navbar-logo {
+  background: url("/public/pictures/images/logo.png") no-repeat center;
+  background-size: contain;
+  width: 140px;
+  height: 45px;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-links li a:hover {
+  color: #ff7f32;
+}
+
+.navbar-cta .cta-btn {
+  background: #ff7f32;
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+  white-space: nowrap;
+}
+
+.navbar-cta .cta-btn:hover {
+  background: #e96c22;
+}
+
+/* ✅ Mobile view */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.4rem 1rem;
+  }
+
+  .navbar-hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    position: absolute;
+    right: 1rem;
+  }
+
+  .navbar-hamburger .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+  }
+
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: #000000d0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 0.8rem 0;
+    border-radius: 8px;
+  }
+
+  .navbar-links.active {
+    display: flex;
+  }
+
+  .navbar-links li a {
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+    padding: 0.5rem 0;
+  }
+
+  .navbar-cta {
+    display: none;
+  }
+}
+
+/* ✅ Small mobile adjustments */
+@media (max-width: 480px) {
+  .navbar-logo {
+    width: 120px;
+    height: 40px;
+  }
+
+  .navbar-links li a {
+    font-size: 0.85rem;
+  }
+}

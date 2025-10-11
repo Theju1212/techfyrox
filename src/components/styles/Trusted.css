@@ -1,0 +1,228 @@
+.trusted {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.trusted-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  width: 100%;
+}
+
+.trusted-title span {
+  color: #f7941d;
+}
+
+.trusted-subtitle {
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ✅ UPDATED: Carousel container */
+.testimonial-carousel {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
+
+/* ✅ UPDATED: The slide track */
+.testimonial-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  /* The width is now determined by the cards inside */
+}
+
+/* ✅ UPDATED: Each testimonial card */
+.testimonial-card {
+  /* This ensures each card takes full width and doesn't shrink */
+  width: 100%;
+  flex-shrink: 0;
+
+  /* Keep your styling */
+  border: 2px solid #f7941d;
+  border-radius: 14px;
+  padding: 2rem;
+  background: #fce3c3;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.stars {
+  color: #f7941d;
+  font-size: 1.2rem;
+}
+
+.author-info {
+  text-align: right;
+}
+
+.testimonial-author {
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+  color: #333;
+  font-size: 1rem;
+}
+
+.testimonial-role {
+  font-style: italic;
+  color: #f7941d;
+  font-size: 0.9rem;
+}
+
+.testimonial-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.testimonial-controls button {
+  background: #f7941d;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.testimonial-controls button:hover {
+  background: #d67a0c;
+}
+
+.testimonial-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: #f7941d;
+  transform: scale(1.2);
+}
+
+/* Responsive styles remain the same and should work correctly now */
+@media (max-width: 768px) {
+  .trusted {
+    padding: 3rem 1rem;
+  }
+
+  .trusted-title {
+    font-size: 1.8rem;
+  }
+
+  .trusted-subtitle {
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+  }
+
+  .testimonial-carousel {
+    max-width: 100%;
+  }
+
+  .testimonial-card {
+    padding: 1.5rem;
+    min-height: 250px;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+  }
+
+  .testimonial-footer {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .author-info {
+    text-align: right;
+  }
+
+  .testimonial-controls button {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .trusted-title {
+    font-size: 1.5rem;
+  }
+
+  .testimonial-card {
+    padding: 1.2rem;
+    min-height: 220px;
+  }
+
+  .testimonial-text {
+    font-size: 0.9rem;
+  }
+
+  .testimonial-author {
+    font-size: 0.9rem;
+  }
+
+  .testimonial-role {
+    font-size: 0.8rem;
+  }
+
+  .testimonial-footer {
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: flex-start;
+  }
+
+  .author-info {
+    text-align: left;
+  }
+}

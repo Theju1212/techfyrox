@@ -1,0 +1,119 @@
+.hero {
+  height: 90vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 6rem 1rem 0;
+  overflow: hidden;
+
+  /* 🖼 Correct background path */
+  background: url("/public/assets/images/heroback.jpg") center center / cover no-repeat;
+}
+
+/* 🩶 Mask overlay (fade or shape effect) */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  /* 🟢 You can change this gradient for different mask styles */
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.6) 0%,
+    rgba(0, 0, 0, 0.7) 50%,
+    rgba(0, 0, 0, 0.9) 100%
+  );
+
+  /* Optional soft blur for a cinematic look */
+  backdrop-filter: blur(2px);
+
+  /* Optional mask shape (circle, ellipse, etc.) */
+  /* mask-image: radial-gradient(circle at center, black 60%, transparent 100%);
+     -webkit-mask-image: radial-gradient(circle at center, black 60%, transparent 100%); */
+}
+
+.hero-overlay {
+  max-width: 800px;
+  padding: 2rem;
+  border-radius: 12px;
+  position: relative; /* Keep content above the ::before mask */
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 1.5rem auto;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  padding: 0.75rem 1.8rem;
+  background: #ff7f32;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #e96c22;
+}
+
+/* 📱 Responsive styles */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+    padding: 0 1rem;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero p {
+    font-size: 0.95rem;
+  }
+  .hero-btn {
+    padding: 0.6rem 1.4rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 60vh;
+    padding: 0 0.5rem;
+  }
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+  .hero p {
+    font-size: 0.85rem;
+  }
+  .hero-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+}

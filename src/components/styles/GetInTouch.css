@@ -1,0 +1,68 @@
+.get-in-touch {
+  background-color: #000; 
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px; /* reduced to ~50% of original height */
+  flex-wrap: wrap;
+  font-family: "Poppins", sans-serif;
+}
+
+.get-in-touch-content {
+  max-width: 600px; 
+}
+
+.get-in-touch-content h2 {
+  font-size: 24px; /* reduced from 36px */
+  font-weight: 700;
+  margin-bottom: 6px; /* smaller margin */
+}
+
+.get-in-touch-content p {
+  font-size: 14px; /* reduced from 18px */
+  font-weight: 400;
+  color: #e0e0e0;
+}
+
+.get-in-touch-btn button {
+  background-color: #ff8c1a;
+  color: #fff;
+  border: none;
+  font-size: 13px; /* reduced from 16px */
+  font-weight: 600;
+  padding: 8px 24px; /* reduced from 14px 32px */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px; /* smaller gap */
+}
+
+.get-in-touch-btn button:hover {
+  background-color: #e67e00;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .get-in-touch {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px; /* smaller gap */
+    padding: 20px 10px; /* reduced for mobile */
+  }
+
+  .get-in-touch-content h2 {
+    font-size: 20px; /* smaller for mobile */
+  }
+
+  .get-in-touch-content p {
+    font-size: 12px; /* smaller for mobile */
+  }
+
+  .get-in-touch-btn button {
+    font-size: 12px;
+    padding: 7px 20px;
+  }
+}

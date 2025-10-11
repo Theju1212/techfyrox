@@ -1,0 +1,197 @@
+/* Main Container */
+.careers-page {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #fff;
+  padding-bottom: 30px; 
+}
+
+/* Hero Section */
+.careers-hero {
+  background: url("/public/assets/images/carriers_herobg.png") center/cover
+    no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.careers-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 60px;
+  border-radius: 16px;
+  max-width: 800px;
+  backdrop-filter: blur(4px);
+}
+
+.hero-overlay h1 {
+  color: #fff;
+  font-size: 2.6rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.hero-overlay p {
+  color: #eee;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 10px 26px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #ff9d00;
+  border-color: #ff9d00;
+}
+
+/* --- Join Section --- */
+.join-section {
+  text-align: center;
+  background: none;
+  margin: 60px auto 40px;
+  width: 100%;
+  padding: 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.join-section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.join-section span {
+  color: #ff9d00;
+}
+
+.join-section p {
+  color: #555;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.btn-orange {
+  background-color: #ff9d00;
+  color: #fff;
+  border: none;
+  padding: 12px 36px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+
+/* === UPDATED: WHY WORK SECTION === */
+.why-work-section {
+  text-align: center;
+  padding: 80px 20px; /* Reduced top/bottom padding slightly */
+  background: #fff;
+}
+
+.why-work-section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.why-work-section h2 span {
+  color: #ff8c00;
+}
+
+.why-work-section .why-desc { /* Targeted the description paragraph */
+  max-width: 850px;
+  margin: 0 auto 50px; /* Reduced bottom margin */
+  line-height: 1.7;
+  color: #555;
+}
+
+/* === Cards Layout (Flexbox for 3-2 Centered Layout) === */
+.why-work-grid {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap to the next line */
+  justify-content: center; /* Centers items horizontally */
+  gap: 30px; /* Space between cards */
+  max-width: 1000px; /* Constrains the width to force wrapping */
+  margin: 0 auto; /* Centers the whole grid container */
+}
+
+/* === Individual Card (Smaller Size) === */
+.why-card {
+  background: #fff;
+  border: 1.5px solid #ffb74d; /* Slightly softer border color */
+  border-radius: 16px; /* A bit more rounded */
+  padding: 25px;
+  width: 290px; /* Reduced width */
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(255, 140, 0, 0.2);
+  border-color: #ff8c00;
+}
+
+.why-icon {
+  font-size: 38px; /* Slightly smaller icon */
+  color: #ff8c00;
+  margin-bottom: 15px;
+}
+
+.why-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.why-card p {
+  font-size: 0.9rem; /* Slightly smaller font for the card text */
+  color: #555;
+  line-height: 1.6;
+  margin: 0; /* Reset margin for card paragraph */
+}
+
+/* === Responsive === */
+@media (max-width: 992px) {
+  /* Flexbox handles this gracefully, but we can adjust the gap */
+  .why-work-grid {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .why-work-section {
+    padding: 60px 15px;
+  }
+  .why-card {
+    width: 100%; /* Cards take full width on small screens */
+  }
+}

@@ -1,0 +1,235 @@
+.services-page {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+}
+
+/* Hero Section */
+/* These remain simple as they are unique enough */
+.services-hero {
+  width: 100%;
+  height: 100vh;
+  background: #585858;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.services-hero .hero-content h1 {
+  color: #fff;
+  font-size: 3rem;
+  text-align: center;
+}
+
+/* Stats Section */
+.services-page .services-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 2rem 5%;
+}
+
+.services-page .stat-box {
+  flex: 1 1 200px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 0; /* sharp edges */
+  padding: 1.5rem;
+  background: #e9e9e9; /* more grey tone */
+  position: relative;
+  animation: glowWhiteGrey 3s infinite ease-in-out;
+  box-shadow: 0 0 15px rgba(200, 200, 200, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Continuous white-grey glowing effect */
+@keyframes glowWhiteGrey {
+  0% {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4),
+      0 0 20px rgba(180, 180, 180, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.6),
+      0 0 25px rgba(200, 200, 200, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4),
+      0 0 20px rgba(180, 180, 180, 0.5);
+  }
+}
+
+.services-page .stat-box h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 0.3rem;
+}
+
+.services-page .stat-box p {
+  color: #333;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Hero Text */
+.services-page .services-hero-text {
+  text-align: center;
+  padding: 2rem 8%;
+  max-width: 100%;
+}
+
+.services-page .services-hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.services-page .services-hero-text h1 span {
+  color: #f97316;
+}
+
+.services-page .services-hero-text p {
+  margin-top: 0.8rem;
+  line-height: 1.6;
+  font-size: 1rem;
+  color: #444;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Services Grid */
+.services-page .services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding: 3rem 6%;
+}
+
+/* Service Card with Teal Border */
+.services-page .service-card {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #20bfa9; /* teal border around card */
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 0 12px rgba(32, 191, 169, 0.18); /* soft teal glow */
+}
+
+.services-page .service-card:hover {
+  transform: translateY(-6px);
+  border-color: #6ef2d7;
+  box-shadow: 0 0 22px rgba(32, 191, 169, 0.4); /* brighter teal glow */
+}
+
+/* Image Container — with top, left, and right spacing */
+.services-page .image-container {
+  width: 100%;
+  height: 280px; /* slightly taller image */
+  overflow: hidden;
+  background: #fff;
+  border: none;
+  padding: 18px 18px 0 18px; /* top + left + right */
+  box-sizing: border-box;
+}
+
+/* Image — sharp edges, full cover, spacing from sides */
+.services-page .image-container img {
+  width: calc(100% - 36px); /* maintains side spacing */
+  height: 100%;
+  margin: 0 18px; /* equal left-right gap inside container */
+  object-fit: cover;
+  border-radius: 0; /* sharp edges */
+  display: block;
+}
+
+
+/* Card Content */
+.services-page .card-content {
+  padding: 2rem 1.5rem;
+}
+
+.services-page .card-content h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+  color: #000;
+}
+
+.services-page .card-content p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.services-page .card-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.services-page .card-content ul li {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 0.6rem;
+  gap: 0.6rem;
+}
+
+/* Tick Circle */
+.services-page .tick-circle {
+  background: #9a9a9a;
+  color: #fff;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+/* Stat Boxes — animated grey glow */
+/* The stat-box animation is already specific enough, but we prefix it for safety */
+.services-page .stat-box {
+  background: #f8f8f8;
+  padding: 1.5rem 1rem;
+  border-radius: 10px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  transition: box-shadow 0.4s ease, transform 0.3s ease;
+  animation: greyPulse 2s infinite alternate;
+  box-shadow: 0 0 10px rgba(180, 180, 180, 0.25);
+}
+
+.services-page .stat-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(160, 160, 160, 0.45);
+}
+
+/* Grey Glow Animation */
+@keyframes greyPulse {
+  0% {
+    box-shadow: 0 0 10px rgba(170, 170, 170, 0.25);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(190, 190, 190, 0.45);
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .services-page .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-page .image-container {
+    height: 220px;
+    padding: 14px 14px 0 14px;
+  }
+}

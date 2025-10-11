@@ -1,0 +1,212 @@
+/* General Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Main container */
+.open-positions-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left Section */
+.positions-left {
+  flex: 0 1 60%;
+}
+
+.positions-left h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  margin: 0 0 5px 0;
+}
+
+.positions-left h2 span {
+  color: #FFA500;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.positions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Job card */
+.position-card {
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px 25px;
+  transition: box-shadow 0.3s ease;
+}
+
+.position-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.position-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.position-title h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 4px 0;
+}
+
+.position-info {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.chevron {
+  transition: transform 0.3s ease;
+}
+
+.position-card.open .chevron {
+  transform: rotate(180deg);
+}
+
+/* --- KEY CHANGE: Dropdown Animation and Style --- */
+.dropdown-content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+}
+
+.dropdown-inner {
+  padding: 20px 15px;
+  background-color: rgba(255, 165, 0, 0.08); /* Pale orange background */
+  border-left: 4px solid #FFA500; /* Orange accent line */
+  border-radius: 4px;
+}
+
+/* This is what happens when the 'open' class is added */
+.position-card.open .dropdown-content {
+  max-height: 250px; /* A value larger than any expected content */
+  opacity: 1;
+  margin-top: 20px;
+}
+
+.dropdown-content h4 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.dropdown-content p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Right Section Container */
+.positions-right {
+  flex: 0 1 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  /* --- KEY CHANGE: Pushes the right column down to align perfectly --- */
+  margin-top: 115px; /* Adjust this value slightly if needed */
+}
+
+.intro-text-block {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  border-left: 3px solid #ccc;
+  padding-left: 15px;
+  margin: 0;
+}
+
+.reach-us-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 25px;
+  background-color: #fff;
+  text-align: left;
+}
+
+.reach-us-card h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.reach-us-card p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.contact-img {
+  width: 100%;
+  height: 250px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  background: url("/public/pictures/images/contact.jpeg") center/cover no-repeat;
+}
+
+.reach-us-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.email {
+  font-weight: 500;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #FFA500;
+  border-radius: 50%;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: translateY(-3px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .open-positions-container {
+    flex-direction: column;
+  }
+  .positions-right {
+    margin-top: 0; /* Reset margin for mobile view */
+  }
+}

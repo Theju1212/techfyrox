@@ -1,0 +1,189 @@
+.visionaries {
+  padding: 1rem; /* remove padding so orange line touches top */
+}
+
+/* .vision-top-line {
+  height: 50px;
+  width: 100%;
+  background: linear-gradient(to right, #ff7f32, #ffb347); 
+} */
+
+.vision-top-line {
+  height: 70px; /* adjust thickness */
+  width: 100%;
+  background: linear-gradient(to right, #ff8c00, #05a5a5);
+  border-radius: 2px; /* optional: rounded edges */
+}
+
+
+.vision-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding:1rem;
+}
+
+.vision-left {
+  flex: 1;
+ 
+  
+}
+
+.vision-left h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.vision-left span {
+  color: #ff7f32;
+}
+
+.vision-left p {
+  max-width: 600px;
+  margin-bottom: 2rem;
+  color: #444;
+}
+
+.vision-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Default card */
+.vision-card {
+  padding: 0.7rem;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 5px solid transparent;
+}
+
+/* Hover effect */
+.vision-card:hover {
+  transform: translateX(5px);
+}
+
+/* Active (selected) card */
+.vision-card.active {
+  border-left: 10px solid #05a5a5; /* blue line */
+  background: #ffffff;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Right side */
+.vision-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 1rem;
+}
+
+.vision-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.vision-image {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+/* Floating orange labels */
+.tag {
+  position: absolute;
+  background: #f28c38;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+}
+
+/* --- New tag positions --- */
+.tag1 {
+  top: 45%;
+  left: 5px; /* left shoulder (top left) */
+  background: #fff;              /* white background */
+  color: #f28c38;                /* orange text */
+  border: 2px solid #f28c38;     /* orange border */
+  border-radius: 6px;            /* rounded corners */
+  padding: 1rem 2rem;      /* increase inner spacing — more width & height */
+  font-size: 1rem;         /* increase text size */
+  min-width: 120px;        /* optional — fix minimum width */
+  text-align: center;    
+}
+
+.tag2 {
+  bottom: 8%;
+  left: 45px; /* left elbow */
+  padding: 1rem 2rem;      /* increase inner spacing — more width & height */
+  font-size: 1rem;         /* increase text size */
+  min-width: 120px;        /* optional — fix minimum width */
+  text-align: center;  
+}
+
+.tag3 {
+  bottom: 15%;
+  right: -80px; /* right elbow */
+ padding: 1rem 2rem;      /* increase inner spacing — more width & height */
+  font-size: 1rem;         /* increase text size */
+  min-width: 120px;        /* optional — fix minimum width */
+  text-align: center;  
+}
+/* Horizontal teal line below the image */
+.vision-line {
+  width: 280px; /* adjust width as needed */
+  height: 6px; /* thickness of line */
+  background-color: #008080; /* teal color */
+  border-radius: 4px;
+  margin-top: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive layout */
+@media (max-width: 992px) {
+  .vision-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .vision-right {
+    margin-top: 2rem;
+  }
+
+  .vision-image {
+    max-width: 300px;
+  }
+
+  .tag {
+    position: static;
+    display: inline-block;
+    margin: 0.4rem;
+  }
+}
+
+
+
+
+@media (max-width: 600px) {
+  .vision-image {
+    max-width: 250px;
+  }
+
+  .tag {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+  }
+}

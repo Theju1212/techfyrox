@@ -1,0 +1,19 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  /* Page spacing */
+  padding: 0;
+  margin: 0;
+
+  /* Optional background */
+  background-color: #ffffff; 
+}
+
+.home-page > * {
+  width: 100%;         /* each section takes full width */
+   /*max-width: 1200px;   /* keep sections centered */
+  margin: 0 auto;      /* center content */
+}

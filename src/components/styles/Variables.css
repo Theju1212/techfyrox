@@ -1,0 +1,24 @@
+:root {
+  /* 🎨 Brand Colors */
+  --primary: #ff7f32;
+  --primary-dark: #e96c22;
+  --text-dark: #111;
+  --text-light: #fff;
+  --gray: #777;
+
+  /* ✍ Typography */
+  --font-family: "Inter", Arial, sans-serif;
+
+  /* 📏 Spacing scale */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  /* 📱 Breakpoints */
+  --mobile: 480px;
+  --tablet: 768px;
+  --laptop: 1024px;
+  --desktop: 1280px;
+}

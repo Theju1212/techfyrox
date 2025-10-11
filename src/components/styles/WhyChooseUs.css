@@ -1,0 +1,143 @@
+.whychoose-section {
+  background-color: #fff;
+  padding: 120px 8%;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #111;
+}
+
+.whychoose-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.whychoose-subtitle {
+  color: rgba(17, 17, 17, 0.15);
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.whychoose-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.whychoose-title span {
+  color: #ff7b00;
+}
+
+.whychoose-desc {
+  color: #666;
+  font-size: 17px;
+  margin-bottom: 80px;
+  line-height: 1.6;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* --- GRID LAYOUT --- */
+.whychoose-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 70px 50px;
+  text-align: left;
+}
+
+/* --- INDIVIDUAL ITEM --- */
+.whychoose-item h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+/* --- NUMBER STYLING WITH PEARL ANIMATION --- */
+.whychoose-item h3 span {
+  font-size: 26px;
+  font-weight: 900;
+  color: #008080;
+  display: inline-block;
+  animation: pearlPop 1.2s ease-in-out infinite alternate;
+}
+
+/* glowing pearl effect */
+@keyframes pearlPop {
+  0% {
+    transform: scale(1);
+    text-shadow: 0 0 0px rgba(0, 128, 128, 0);
+  }
+  50% {
+    transform: scale(1.15);
+    text-shadow: 0 0 12px rgba(0, 128, 128, 0.5);
+  }
+  100% {
+    transform: scale(1);
+    text-shadow: 0 0 0px rgba(0, 128, 128, 0);
+  }
+}
+
+/* --- HORIZONTAL LINE BETWEEN NUMBER AND TEXT --- */
+.title-line {
+  height: 1px;
+  width: 40px;
+  background: #ccc;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* --- DESCRIPTION TEXT --- */
+.whychoose-item p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 320px;
+  font-weight: 500;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 992px) {
+  .whychoose-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .whychoose-item {
+    text-align: center;
+  }
+
+  .whychoose-item h3 {
+    justify-content: center;
+  }
+
+  .whychoose-item p {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .whychoose-section {
+    padding: 80px 5%;
+  }
+
+  .whychoose-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .whychoose-title {
+    font-size: 36px;
+  }
+
+  .title-line {
+    display: none;
+  }
+}

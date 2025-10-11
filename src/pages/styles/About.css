@@ -1,0 +1,146 @@
+.about-hero {
+  position: relative;
+  background-color: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  padding: 120px 0 160px;
+  overflow: visible;
+}
+
+.about-content {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 40px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 700px;
+  height: 400px;
+  margin: 30px auto 0;
+  background: url("/public/pictures/images/about_herobg.jpeg") center/cover no-repeat;
+  border-radius: 10px;
+}
+
+.hero-watermark {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: clamp(80px, 10vw, 160px);
+  font-weight: 900;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.25) 48%,
+    rgba(0, 0, 0, 0.2) 52%
+  );
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.2);
+  mix-blend-mode: normal;
+  pointer-events: none;
+  z-index: 1;
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* WHO WE ARE */
+.who-we-are {
+  background-color: #fff;
+  color: #111;
+  text-align: center;
+  padding: 120px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.who-we-are h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.who-we-are h2 span {
+  color: #ff7b00;
+}
+
+.who-we-are p {
+  max-width: 850px;
+  margin: 0 auto 16px auto;
+  line-height: 1.6;
+  font-size: 1rem;
+  color: #333;
+}
+
+.aboutus-page > section,
+.aboutus-page > div {
+  margin-bottom: 50px; /* reduced from 100px to 50px */
+}
+
+.aboutus-page > section:last-of-type,
+.aboutus-page > div:last-of-type {
+  margin-bottom: 0;
+}
+
+.who-we-are {
+  padding: 60px 0; /* reduced from 120px */
+}
+
+@media (max-width: 1024px) {
+  .who-we-are {
+    padding: 50px 0; /* reduced from 100px */
+  }
+}
+
+@media (max-width: 768px) {
+  .who-we-are {
+    padding: 40px 0; /* reduced from 80px */
+  }
+
+  .aboutus-page > section,
+  .aboutus-page > div {
+    margin-bottom: 35px; /* reduced from 70px */
+  }
+}
+
+
+.aboutus-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.aboutus-page > section {
+  flex: 1;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 1024px) {
+  .hero-watermark {
+    bottom: -80px;
+    font-size: clamp(60px, 9vw, 130px);
+  }
+
+  .who-we-are {
+    padding: 100px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-watermark {
+    bottom: -60px;
+    font-size: clamp(45px, 8vw, 100px);
+  }
+
+  .who-we-are {
+    padding: 80px 0;
+  }
+
+  .aboutus-page > section,
+  .aboutus-page > div {
+    margin-bottom: 70px;
+  }
+}

@@ -1,0 +1,131 @@
+.industries-section {
+  width: 100%;
+  padding: 120px 8%;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+.industries-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1300px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.industries-image {
+  flex: 1;
+  min-width: 400px;
+}
+
+.industries-image-bg {
+  width: 100%;
+  height: 420px;
+  border-radius: 10px;
+  background: url("/public/pictures/images/whatweserve.jpg") center/cover no-repeat;
+}
+
+.industries-content {
+  flex: 1;
+  min-width: 400px;
+}
+
+.industries-content h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.industries-content h2 span {
+  color: #ff7b00;
+}
+
+.industries-content p {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+
+.industries-list {
+  display: flex;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+.industries-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.industries-list li {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #111;
+  font-size: 16px;
+}
+
+.industries-list li .icon {
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+/* ICON COLORS */
+.ecommerce {
+  color: #0099ff;
+}
+.fintech {
+  color: #2a9df4;
+}
+.edtech {
+  color: #9b59b6;
+}
+.healthtech {
+  color: #ff6b6b;
+}
+.logistics {
+  color: #f4b400;
+}
+.startups {
+  color: #2ecc71;
+}
+.smbusiness {
+  color: #9b59b6;
+}
+.enterprise {
+  color: #3b4cca;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .industries-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .industries-list {
+    justify-content: center;
+    gap: 60px;
+  }
+
+  .industries-list li {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .industries-section {
+    padding: 80px 5%;
+  }
+
+  .industries-image-bg {
+    height: 320px;
+  }
+}

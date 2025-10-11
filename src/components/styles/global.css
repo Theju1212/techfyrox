@@ -1,0 +1,48 @@
+/* 1. Reset browser defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Body defaults */
+body {
+  font-family: var(--font-family, "Inter", Arial, sans-serif);
+  line-height: 1.6;
+  background: #fff;
+  color: var(--text-dark);
+}
+
+/* 3. Headings & paragraphs */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+p {
+  font-size: 1rem;
+  color: var(--gray);
+}
+
+/* 4. Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 5. Responsive typography */
+html {
+  font-size: 100%; /* 16px default */
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 90%; /* slightly smaller on tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 85%; /* smaller on mobile */
+  }
+}

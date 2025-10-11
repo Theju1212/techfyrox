@@ -1,0 +1,134 @@
+.coreValuesContainer {
+  --teal-color: #0f766e;
+  --orange-color: #f97316;
+  --text-light: #ffffff;
+  --text-dark: #333333;
+  --bg-light: #ffffff;
+  --font-family: 'Poppins', sans-serif;
+
+  font-family: var(--font-family);
+  background-color: var(--bg-light);
+  padding: 80px 5vw;
+}
+
+.valuesHeader {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+}
+
+.valuesHeader h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.valuesHeader .highlight {
+  color: var(--orange-color);
+}
+
+.valuesHeader p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* === Grid layout for cards === */
+.valuesLayout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-row-gap: 40px;
+  grid-column-gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Each card wrapper */
+.valueCardWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* === Card Styling (Rectangle) === */
+.valueCard {
+  width: 100%;
+  height: 220px;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(47, 56, 70, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+/* === Hover animation: teal-white impulse === */
+.valueCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.35) 0%, rgba(15, 118, 110, 0.3) 45%, transparent 70%);
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.5s ease;
+}
+
+.valueCard:hover::before {
+  opacity: 1;
+  transform: scale(1.5);
+}
+
+.valueCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(15, 118, 110, 0.3);
+}
+
+/* Card inner content */
+.cardContent {
+  padding: 0 10%;
+  z-index: 2;
+  position: relative;
+}
+
+.cardContent h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.cardContent p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Color variants */
+.teal {
+  background-color: var(--teal-color);
+}
+
+.orange {
+  background-color: var(--orange-color);
+}
+
+/* === Responsive layout === */
+@media (max-width: 992px) {
+  .valuesLayout {
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 25px;
+  }
+}
+
+@media (max-width: 767px) {
+  .valuesLayout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .valueCard {
+    width: 90%;
+    height: 180px;
+  }
+}
