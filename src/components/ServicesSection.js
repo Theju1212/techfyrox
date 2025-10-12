@@ -13,7 +13,7 @@ const services = [
       'Business Model Advisory',
       'Data-Driven Insights',
     ],
-    image: '/assets/images/laptop.jpg',
+    imageClass: 'laptop-image',
     isImageRight: true,
   },
   {
@@ -26,7 +26,7 @@ const services = [
       'Aesthetic Excellence',
       'Usability Testing',
     ],
-    image: '/assets/images/desktop.jpg',
+    imageClass: 'desktop-image',
     isImageRight: false,
   },
   {
@@ -40,7 +40,7 @@ const services = [
       'Ongoing Optimization & Support',
       'Advanced Technology Practices',
     ],
-    image: '/assets/images/coding.jpg',
+    imageClass: 'coding-image',
     isImageRight: true,
   },
   {
@@ -52,7 +52,7 @@ const services = [
       'Analytics Integration',
       'Cross-Browser Compatibility',
     ],
-    image: '/assets/images/webdevelopment.jpg',
+    imageClass: 'webdevelopment-image',
     isImageRight: false,
   },
   {
@@ -67,7 +67,7 @@ const services = [
       'App Testing & Debugging',
       'Performance Optimization',
     ],
-    image: '/assets/images/andriod.jpg',
+    imageClass: 'android-image',
     isImageRight: true,
   },
   {
@@ -81,7 +81,7 @@ const services = [
       'Compliance & Security',
       'Performance Monitoring',
     ],
-    image: '/assets/images/machine.jpg',
+    imageClass: 'machine-image',
     isImageRight: false,
   },
 ];
@@ -138,7 +138,7 @@ const ServicesSection = () => {
                     </div>
                   </div>
                   <div className="card-image-container">
-                    <img src={service.image} alt={service.title} className="card-image" />
+                    <div className={`card-image ${service.imageClass}`}></div>
                   </div>
                 </div>
               </div>

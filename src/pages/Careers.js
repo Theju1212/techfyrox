@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import OpenPositions from "../components/OpenPositions";
 import GetInTouch from "../components/GetInTouch";
 import "./styles/Careers.css";

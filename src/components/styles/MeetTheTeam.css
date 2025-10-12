@@ -41,7 +41,7 @@
   padding: 0 50px;
 }
 
-/* Individual Card */
+/* Card */
 .team-card {
   background-color: #fff;
   border-radius: 15px;
@@ -57,10 +57,31 @@
   transform: translateY(-8px);
 }
 
-.team-card img {
+/* Team Image via CSS */
+.team-image {
   width: 100%;
   height: 400px;
-  object-fit: cover;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease;
+}
+
+/* Hover zoom effect */
+.team-card:hover .team-image {
+  transform: scale(1.05);
+}
+
+/* Team member backgrounds */
+.team1 {
+  background-image: url("/public/pictures/images/nrks.png");
+}
+
+.team2 {
+  background-image: url("/public/pictures/images/nrks.png");
+}
+
+.team3 {
+  background-image: url("/public/pictures/images/nrks.png");
 }
 
 /* Info Box */
@@ -95,14 +116,14 @@
   color: #0a66c2;
 }
 
-/* Responsive Design */
+/* Responsive */
 @media (max-width: 1024px) {
   .team-grid {
     gap: 30px;
     padding: 0 30px;
   }
 
-  .team-card img {
+  .team-image {
     height: 350px;
   }
 }

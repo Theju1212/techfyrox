@@ -102,7 +102,7 @@ function Visionaries() {
       <div className="vision-top-line"></div>
 
       <div className="vision-content">
-        {/* Left side - unchanged */}
+        {/* Left side */}
         <div className="vision-left">
           <h2>
             We Work <span>With</span> Visionaries at Every Level
@@ -129,20 +129,16 @@ function Visionaries() {
           </div>
         </div>
 
-        {/* Right side - image and floating boxes */}
+        {/* Right side */}
         <div className="vision-right">
           <div className="vision-image-wrapper">
-            <img
-              src="/assets/images/vision2.jpg"
-              alt="Business Consultant"
-              className="vision-image"
-            />
+            <div className="vision-image"></div>
             <div className="tag tag1">MVP Development</div>
             <div className="tag tag2">Product Discovery</div>
             <div className="tag tag3">
               Product Development <br /> CTO as a Service
             </div>
-          <div className="vision-line"></div>
+            <div className="vision-line"></div>
           </div>
         </div>
       </div>

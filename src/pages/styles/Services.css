@@ -4,7 +4,6 @@
 }
 
 /* Hero Section */
-/* These remain simple as they are unique enough */
 .services-hero {
   width: 100%;
   height: 100vh;
@@ -35,16 +34,13 @@
   flex: 1 1 200px;
   text-align: center;
   border: 2px solid #ccc;
-  border-radius: 0; /* sharp edges */
   padding: 1.5rem;
-  background: #e9e9e9; /* more grey tone */
+  background: #e9e9e9;
   position: relative;
   animation: glowWhiteGrey 3s infinite ease-in-out;
   box-shadow: 0 0 15px rgba(200, 200, 200, 0.6);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Continuous white-grey glowing effect */
 @keyframes glowWhiteGrey {
   0% {
     box-shadow: 0 0 10px rgba(255, 255, 255, 0.4),
@@ -60,24 +56,10 @@
   }
 }
 
-.services-page .stat-box h2 {
-  font-size: 2rem;
-  font-weight: 700;
-  color: #000;
-  margin-bottom: 0.3rem;
-}
-
-.services-page .stat-box p {
-  color: #333;
-  font-size: 1rem;
-  margin: 0;
-}
-
 /* Hero Text */
 .services-page .services-hero-text {
   text-align: center;
   padding: 2rem 8%;
-  max-width: 100%;
 }
 
 .services-page .services-hero-text h1 {
@@ -108,47 +90,61 @@
   padding: 3rem 6%;
 }
 
-/* Service Card with Teal Border */
 .services-page .service-card {
   display: flex;
   flex-direction: column;
-  border: 2px solid #20bfa9; /* teal border around card */
+  border: 2px solid #20bfa9;
   border-radius: 12px;
-  overflow: hidden;
   background: #fff;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-  box-shadow: 0 0 12px rgba(32, 191, 169, 0.18); /* soft teal glow */
+  transition: 0.3s ease;
+  box-shadow: 0 0 12px rgba(32, 191, 169, 0.18);
 }
 
 .services-page .service-card:hover {
   transform: translateY(-6px);
   border-color: #6ef2d7;
-  box-shadow: 0 0 22px rgba(32, 191, 169, 0.4); /* brighter teal glow */
+  box-shadow: 0 0 22px rgba(32, 191, 169, 0.4);
 }
 
-/* Image Container — with top, left, and right spacing */
+/* Image Container (Background Image from CSS) */
 .services-page .image-container {
-  width: 100%;
-  height: 280px; /* slightly taller image */
-  overflow: hidden;
-  background: #fff;
-  border: none;
-  padding: 18px 18px 0 18px; /* top + left + right */
-  box-sizing: border-box;
+  width: calc(100% - 50px); /* leaves 25px gap on both sides */
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-bottom: 2px solid #20bfa9;
+   margin: 25px auto 0 auto; /* 25px top + side space */
+
+  
 }
 
-/* Image — sharp edges, full cover, spacing from sides */
-.services-page .image-container img {
-  width: calc(100% - 36px); /* maintains side spacing */
-  height: 100%;
-  margin: 0 18px; /* equal left-right gap inside container */
-  object-fit: cover;
-  border-radius: 0; /* sharp edges */
-  display: block;
+/* ✅ Image Classes */
+.laptop-image {
+  background-image: url("/public/assets/images/laptop.jpg");
 }
 
+.desktop-image {
+  background-image: url("/public/assets/images/desktop.jpg");
+}
 
-/* Card Content */
+.coding-image {
+  background-image: url("/public/assets/images/coding.jpg");
+}
+
+.webdevelopment-image {
+  background-image: url("/public/assets/images/webdevelopment.jpg");
+}
+
+.android-image {
+  background-image: url("/public/assets/images/andriod.jpg");
+}
+
+.machine-image {
+  background-image: url("/public/assets/images/machine.jpg");
+}
+
+/* Content */
 .services-page .card-content {
   padding: 2rem 1.5rem;
 }
@@ -194,42 +190,12 @@
   font-size: 0.8rem;
 }
 
-/* Stat Boxes — animated grey glow */
-/* The stat-box animation is already specific enough, but we prefix it for safety */
-.services-page .stat-box {
-  background: #f8f8f8;
-  padding: 1.5rem 1rem;
-  border-radius: 10px;
-  text-align: center;
-  font-family: "Poppins", sans-serif;
-  transition: box-shadow 0.4s ease, transform 0.3s ease;
-  animation: greyPulse 2s infinite alternate;
-  box-shadow: 0 0 10px rgba(180, 180, 180, 0.25);
-}
-
-.services-page .stat-box:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 18px rgba(160, 160, 160, 0.45);
-}
-
-/* Grey Glow Animation */
-@keyframes greyPulse {
-  0% {
-    box-shadow: 0 0 10px rgba(170, 170, 170, 0.25);
-  }
-  100% {
-    box-shadow: 0 0 20px rgba(190, 190, 190, 0.45);
-  }
-}
-
 /* Responsive */
 @media (max-width: 992px) {
   .services-page .services-grid {
     grid-template-columns: 1fr;
   }
-
   .services-page .image-container {
     height: 220px;
-    padding: 14px 14px 0 14px;
   }
 }

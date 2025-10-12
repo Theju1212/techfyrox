@@ -1,6 +1,5 @@
-/* Scoped only to CaseStudies page */
 .casestudies-page {
-  --hero-h: 500px; /* change this once to control hero & cards */
+  --hero-h: 500px;
   font-family: "Poppins", sans-serif;
   background-color: #fff;
   color: #222;
@@ -10,7 +9,7 @@
 .casestudies-hero {
   width: 100%;
   height: var(--hero-h);
-  background-color: #1a1a1a;
+  background: #1a1a1a;
   opacity: 0.9;
 }
 
@@ -40,62 +39,87 @@
   margin: 0 auto;
 }
 
-/* ========== CASE STUDIES STACK ========== */
-/* Use a vertical stack so each card occupies a full row and matches hero height */
+/* Grid Layout */
 .casestudies-grid {
   display: flex;
   flex-direction: column;
-  gap: 2.5rem;               /* consistent spacing between the 4 images */
-  max-width: 1200px;         /* card max width to align with content width */
+  gap: 2.5rem;
+  max-width: 1200px;
   margin: 0 auto 4rem;
   padding: 0 2rem;
 }
 
-/* Each card is same height as hero, centered and with nice radius/shadow */
+/* Common Case Card Style */
 .case-card {
-  height: var(--hero-h);     /* same as hero */
+  height: var(--hero-h);
   width: 100%;
-  max-width: 1200px;         /* same as container */
+  max-width: 1200px;
   margin: 0 auto;
   overflow: hidden;
   border-radius: 14px;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
-  background: #fff;
-  transition: transform 0.3s ease;
-}
-
-/* Image fills the card without distortion (cropped if necessary) */
-.case-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.4s ease;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease, background-size 0.4s ease;
 }
 
 .case-card:hover {
   transform: translateY(-6px);
+  background-size: 105%;
 }
 
-.case-card:hover img {
-  transform: scale(1.03);
+/* Individual Case Images */
+.case1 {
+  background-image: url("/public/assets/images/casestudy1.jpg");
 }
 
-/* Responsive: reduce heights on smaller screens so they don't dominate the viewport */
+.case2 {
+  background-image: url("/public/assets/images/casestudy2.jpg");
+}
+
+.case3 {
+  background-image: url("/public/assets/images/casestudy3.jpg");
+}
+
+.case4 {
+  background-image: url("/public/assets/images/casestudy4.jpg");
+}
+
+/* Responsive Adjustments */
 @media (max-width: 1100px) {
-  .casestudies-page { --hero-h: 440px; }
-  .casestudies-intro h1 { font-size: 2.6rem; }
+  .casestudies-page {
+    --hero-h: 440px;
+  }
+  .casestudies-intro h1 {
+    font-size: 2.6rem;
+  }
 }
 
 @media (max-width: 768px) {
-  .casestudies-page { --hero-h: 320px; }
-  .casestudies-intro h1 { font-size: 2.2rem; }
-  .casestudies-intro { margin: 2.5rem auto; padding: 0 1rem; }
-  .casestudies-grid { gap: 1.5rem; padding: 0 1rem; }
+  .casestudies-page {
+    --hero-h: 320px;
+  }
+  .casestudies-intro h1 {
+    font-size: 2.2rem;
+  }
+  .casestudies-intro {
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+  .casestudies-grid {
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
 }
 
 @media (max-width: 420px) {
-  .casestudies-page { --hero-h: 260px; }
-  .casestudies-intro h1 { font-size: 1.6rem; }
-  .case-card { border-radius: 10px; }
+  .casestudies-page {
+    --hero-h: 260px;
+  }
+  .casestudies-intro h1 {
+    font-size: 1.6rem;
+  }
+  .case-card {
+    border-radius: 10px;
+  }
 }

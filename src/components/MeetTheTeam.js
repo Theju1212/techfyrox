@@ -4,27 +4,9 @@ import { FaLinkedin } from "react-icons/fa";
 
 const MeetTheTeam = () => {
   const teamMembers = [
-    {
-      id: 1,
-      name: "Rajeev Ranjan",
-      role: "CEO & Founder",
-      image: "/pictures/images/nrks.png",
-      linkedin: "#",
-    },
-    {
-      id: 2,
-      name: "Rajeev Ranjan",
-      role: "CEO & Founder",
-      image: "/pictures/images/nrks.png",
-      linkedin: "#",
-    },
-    {
-      id: 3,
-      name: "Rajeev Ranjan",
-      role: "CEO & Founder",
-      image: "/pictures/images/nrks.png",
-      linkedin: "#",
-    },
+    { id: 1, name: "Rajeev Ranjan", role: "CEO & Founder", linkedin: "#" },
+    { id: 2, name: "Rajeev Ranjan", role: "CEO & Founder", linkedin: "#" },
+    { id: 3, name: "Rajeev Ranjan", role: "CEO & Founder", linkedin: "#" },
   ];
 
   return (
@@ -41,9 +23,9 @@ const MeetTheTeam = () => {
       </div>
 
       <div className="team-grid">
-        {teamMembers.map((member) => (
+        {teamMembers.map((member, index) => (
           <div key={member.id} className="team-card">
-            <img src={member.image} alt={member.name} />
+            <div className={`team-image team${index + 1}`}></div>
             <div className="team-info">
               <div>
                 <h3>{member.name}</h3>

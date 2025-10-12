@@ -22,23 +22,12 @@ const CaseStudies = () => {
         </p>
       </section>
 
-      {/* Case Studies Stack (one big card per row) */}
+      {/* Case Studies Stack */}
       <section className="casestudies-grid">
-        <div className="case-card">
-          <img src="/assets/images/casestudy1.jpg" alt="Case Study 1" />
-        </div>
-
-        <div className="case-card">
-          <img src="/assets/images/casestudy2.jpg" alt="Case Study 2" />
-        </div>
-
-        <div className="case-card">
-          <img src="/assets/images/casestudy3.jpg" alt="Case Study 3" />
-        </div>
-
-        <div className="case-card">
-          <img src="/assets/images/casestudy4.jpg" alt="Case Study 4" />
-        </div>
+        <div className="case-card case1"></div>
+        <div className="case-card case2"></div>
+        <div className="case-card case3"></div>
+        <div className="case-card case4"></div>
       </section>
 
       <GetInTouch />

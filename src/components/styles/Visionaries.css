@@ -1,33 +1,25 @@
 .visionaries {
-  padding: 1rem; /* remove padding so orange line touches top */
+  padding: 1rem;
 }
 
-/* .vision-top-line {
-  height: 50px;
-  width: 100%;
-  background: linear-gradient(to right, #ff7f32, #ffb347); 
-} */
-
+/* Top gradient line */
 .vision-top-line {
-  height: 70px; /* adjust thickness */
+  height: 70px;
   width: 100%;
   background: linear-gradient(to right, #ff8c00, #05a5a5);
-  border-radius: 2px; /* optional: rounded edges */
+  border-radius: 2px;
 }
-
 
 .vision-content {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  padding:1rem;
+  padding: 1rem;
 }
 
 .vision-left {
   flex: 1;
- 
-  
 }
 
 .vision-left h2 {
@@ -70,7 +62,7 @@
 
 /* Active (selected) card */
 .vision-card.active {
-  border-left: 10px solid #05a5a5; /* blue line */
+  border-left: 10px solid #05a5a5;
   background: #ffffff;
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
 }
@@ -90,14 +82,16 @@
   display: inline-block;
 }
 
+/* ✅ Image from public/assets/images folder */
 .vision-image {
-  max-width: 500px;
-  width: 100%;
-  height: auto;
+  width: 500px;
+  height: 400px;
+  background: url("/public/assets/images/vision2.jpg") center/cover no-repeat;
+  border-radius: 10px;
   transition: transform 0.3s ease;
 }
 
-/* Floating orange labels */
+/* Floating tags */
 .tag {
   position: absolute;
   background: #f28c38;
@@ -110,49 +104,49 @@
   white-space: nowrap;
 }
 
-/* --- New tag positions --- */
 .tag1 {
   top: 45%;
-  left: 5px; /* left shoulder (top left) */
-  background: #fff;              /* white background */
-  color: #f28c38;                /* orange text */
-  border: 2px solid #f28c38;     /* orange border */
-  border-radius: 6px;            /* rounded corners */
-  padding: 1rem 2rem;      /* increase inner spacing — more width & height */
-  font-size: 1rem;         /* increase text size */
-  min-width: 120px;        /* optional — fix minimum width */
-  text-align: center;    
+  left: 5px;
+  background: #fff;
+  color: #f28c38;
+  border: 2px solid #f28c38;
+  border-radius: 6px;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  min-width: 120px;
+  text-align: center;
 }
 
 .tag2 {
   bottom: 8%;
-  left: 45px; /* left elbow */
-  padding: 1rem 2rem;      /* increase inner spacing — more width & height */
-  font-size: 1rem;         /* increase text size */
-  min-width: 120px;        /* optional — fix minimum width */
-  text-align: center;  
+  left: 45px;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  min-width: 120px;
+  text-align: center;
 }
 
 .tag3 {
   bottom: 15%;
-  right: -80px; /* right elbow */
- padding: 1rem 2rem;      /* increase inner spacing — more width & height */
-  font-size: 1rem;         /* increase text size */
-  min-width: 120px;        /* optional — fix minimum width */
-  text-align: center;  
+  right: -80px;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  min-width: 120px;
+  text-align: center;
 }
-/* Horizontal teal line below the image */
+
+/* Horizontal teal line */
 .vision-line {
-  width: 280px; /* adjust width as needed */
-  height: 6px; /* thickness of line */
-  background-color: #008080; /* teal color */
+  width: 280px;
+  height: 6px;
+  background-color: #008080;
   border-radius: 4px;
   margin-top: 1rem;
   margin-left: auto;
   margin-right: auto;
 }
 
-/* Responsive layout */
+/* Responsive */
 @media (max-width: 992px) {
   .vision-content {
     flex-direction: column;
@@ -164,7 +158,8 @@
   }
 
   .vision-image {
-    max-width: 300px;
+    width: 300px;
+    height: 250px;
   }
 
   .tag {
@@ -174,12 +169,10 @@
   }
 }
 
-
-
-
 @media (max-width: 600px) {
   .vision-image {
-    max-width: 250px;
+    width: 250px;
+    height: 200px;
   }
 
   .tag {

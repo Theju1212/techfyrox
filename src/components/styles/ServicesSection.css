@@ -206,6 +206,41 @@
   object-fit: cover;
   border-radius: 10px;
 }
+/* ✅ Image backgrounds handled from public/assets/images */
+.card-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ✅ Specific image mappings */
+.laptop-image {
+  background-image: url("/public/assets/images/laptop.jpg");
+}
+
+.desktop-image {
+  background-image: url("/public/assets/images/desktop.jpg");
+}
+
+.coding-image {
+  background-image: url("/public/assets/images/coding.jpg");
+}
+
+.webdevelopment-image {
+  background-image: url("/public/assets/images/webdevelopment.jpg");
+}
+
+.android-image {
+  background-image: url("/public/assets/images/andriod.jpg");
+}
+
+.machine-image {
+  background-image: url("/public/assets/images/machine.jpg");
+}
+
 
 /* Responsive */
 @media (max-width: 1024px) {
@@ -238,12 +273,15 @@
     flex-direction: column;
   }
 
-  .services-section .card-image-container {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    margin-bottom: 20px;
-  }
+.services-section .card-image-container {
+  width: 270px;
+  height: 270px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
   
   .services-section .card-image {
     width: 100%;
