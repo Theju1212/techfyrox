@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/techfyrox/static/css/main.9dbe594a.css",
+    "main.css": "/techfyrox/static/css/main.87d25f8c.css",
     "main.js": "/techfyrox/static/js/main.27d7d3e3.js",
     "static/media/carriers_herobg.png": "/techfyrox/static/media/carriers_herobg.62395b3b0974a1de5593.png",
     "static/media/nrks.png": "/techfyrox/static/media/nrks.5a3d6c21845f72afb4d2.png",
@@ -25,11 +25,11 @@
     "static/media/coding.jpg": "/techfyrox/static/media/coding.1cc61deee8236330b676.jpg",
     "static/media/handcard.png": "/techfyrox/static/media/handcard.b9fdb166ae0afb331ff9.png",
     "index.html": "/techfyrox/index.html",
-    "main.9dbe594a.css.map": "/techfyrox/static/css/main.9dbe594a.css.map",
+    "main.87d25f8c.css.map": "/techfyrox/static/css/main.87d25f8c.css.map",
     "main.27d7d3e3.js.map": "/techfyrox/static/js/main.27d7d3e3.js.map"
   },
   "entrypoints": [
-    "static/css/main.9dbe594a.css",
+    "static/css/main.87d25f8c.css",
     "static/js/main.27d7d3e3.js"
   ]
 }
