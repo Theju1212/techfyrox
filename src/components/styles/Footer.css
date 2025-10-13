@@ -178,6 +178,10 @@
 .footer-bottom-links a:hover {
   opacity: 0.85;
 }
+/* Add bottom spacing so footer doesn’t stick to the page edge */
+footer.footer {
+  margin-bottom: 40px; /* adjust as needed (e.g., 30–60px) */
+}
 
 /* responsive */
 @media (max-width: 992px) {

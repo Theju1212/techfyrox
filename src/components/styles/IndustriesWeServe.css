@@ -103,11 +103,37 @@
   color: #3b4cca;
 }
 
-/* RESPONSIVE */
+/* ========================================= */
+/*              RESPONSIVE DESIGN            */
+/* ========================================= */
+
+@media (max-width: 1200px) {
+  .industries-section {
+    padding: 100px 6%;
+  }
+
+  .industries-content h2 {
+    font-size: 36px;
+  }
+
+  .industries-list {
+    gap: 80px;
+  }
+}
+
 @media (max-width: 992px) {
   .industries-container {
     flex-direction: column;
     text-align: center;
+  }
+
+  .industries-image,
+  .industries-content {
+    min-width: 100%;
+  }
+
+  .industries-image-bg {
+    height: 360px;
   }
 
   .industries-list {
@@ -118,6 +144,10 @@
   .industries-list li {
     justify-content: center;
   }
+
+  .industries-content p {
+    margin: 0 auto 40px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -126,6 +156,67 @@
   }
 
   .industries-image-bg {
-    height: 320px;
+    height: 300px;
+  }
+
+  .industries-content h2 {
+    font-size: 32px;
+  }
+
+  .industries-list {
+    gap: 40px;
+  }
+
+  .industries-list li {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .industries-section {
+    padding: 60px 5%;
+  }
+
+  .industries-content h2 {
+    font-size: 28px;
+  }
+
+  .industries-content p {
+    font-size: 15px;
+  }
+
+  .industries-image-bg {
+    height: 250px;
+  }
+
+  .industries-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .industries-list li {
+    justify-content: flex-start;
+    text-align: left;
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 400px) {
+  .industries-content h2 {
+    font-size: 24px;
+  }
+
+  .industries-content p {
+    font-size: 14px;
+  }
+
+  .industries-image-bg {
+    height: 220px;
+  }
+
+  .industries-list li {
+    font-size: 14px;
   }
 }
